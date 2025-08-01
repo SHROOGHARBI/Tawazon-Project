@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+openai
+pdfkit
+python-multipart
+python-dotenv
+pydantic
+jinja2
